@@ -1,5 +1,7 @@
 # FPL Edge
 
+> Published as a clean snapshot; the original repository contains personal keys and identifiers.
+
 A Fantasy Premier League projection model and dashboard. It pulls the official FPL data plus results, team xG
 and closing odds from football-data.co.uk, projects points for every player over the next gameweeks, and
 suggests transfers, captains and chip timing. It has no build step, no framework and no dependencies: a
